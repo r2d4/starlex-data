@@ -5,7 +5,10 @@ edition = "2024"
 license = "MIT"
 description = "SQLite data store and migrations for Starlex"
 publish = true
-repository = "https://github.com/starlex/starlex.data.oss"
+repository = "https://github.com/r2d4/starlex-data"
+homepage = "https://starlex.dev"
+readme = "README.md"
+exclude = ["/sbxenv.yaml"]
 keywords = ["starlex", "sqlite", "migrations"]
 categories = ["database"]
 
