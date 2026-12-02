@@ -1,7 +1,0 @@
-schemaVersion: "1"
-name: starlex-data-oss
-
-workspace: .
-
-kits:
-  - ${{ env.args.root }}/tools/sandboxes/crates

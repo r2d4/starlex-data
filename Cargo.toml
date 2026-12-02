@@ -8,7 +8,6 @@ publish = true
 repository = "https://github.com/r2d4/starlex-data"
 homepage = "https://starlex.dev"
 readme = "README.md"
-exclude = ["/sbxenv.yaml"]
 keywords = ["starlex", "sqlite", "migrations"]
 categories = ["database"]
 
