@@ -1,0 +1,5 @@
+[tools]
+rust = "1.100.0"
+
+[tasks.migrate]
+run = 'cargo run --locked --bin starlex-migrate -- "$@"'

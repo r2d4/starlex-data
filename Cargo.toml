@@ -1,0 +1,16 @@
+[package]
+name = "starlex-data"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "SQLite data store and migrations for Starlex"
+publish = true
+repository = "https://github.com/starlex/starlex.data.oss"
+keywords = ["starlex", "sqlite", "migrations"]
+categories = ["database"]
+
+[dependencies]
+fs-err = "3"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
